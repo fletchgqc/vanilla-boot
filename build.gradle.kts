@@ -29,7 +29,7 @@ dependencies {
 
 	testImplementation("org.springframework.boot:spring-boot-starter-test")
 	testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
-	testImplementation("io.kotest:kotest-assertions-core-jvm:6.2.7")
+	testImplementation("io.kotest:kotest-assertions-core-jvm:6.3.0")
 	testImplementation("io.mockk:mockk:1.14.13")
 	testImplementation("com.ninja-squad:springmockk:4.0.2")
 
